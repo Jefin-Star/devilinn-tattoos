@@ -1,0 +1,6 @@
+{
+  "name": "DEVILINN TATTOOS",
+  "description": "DEVILINN TATTOOS — Bespoke custom tattoo studio offering blackwork, micro-realism, sacred geometry, and neo-traditional ink with hospital-grade sterilization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
